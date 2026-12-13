@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # TeamSpeak Plugin SDK (sdk/). Vor dem Mergen API-Version und
+  # ts3_functions.h pruefen: ein gruener Build allein reicht nicht.
+  - package-ecosystem: gitsubmodule
+    directory: /
+    schedule:
+      interval: monthly
